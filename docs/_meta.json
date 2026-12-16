@@ -1,0 +1,5 @@
+[
+  { "type": "file", "name": "index", "label": "Overview" },
+  "getting-started",
+  "nodepool-status"
+]

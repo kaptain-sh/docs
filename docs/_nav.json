@@ -1,0 +1,4 @@
+[
+  { "text": "Documentation", "link": "/", "activeMatch": "^/" },
+  { "text": "Edit the docs", "link": "https://github.com/kaptain-sh/docs" }
+]
