@@ -1,23 +1,29 @@
 ---
-description: Learn what Kaptain does, how NodePools reference AWS node templates, and where to start with the Kubernetes node autoscaler.
+pageType: home
+titleSuffix: Kubernetes node autoscaler
+description: Kaptain is an open source Kubernetes node autoscaler written in Rust. Explore node pools, AWS node templates, and controller status.
+hero:
+  badge: Early development
+  name: Kaptain
+  tagline: An open source Kubernetes node autoscaler written in Rust.
+  actions:
+    - theme: brand
+      text: Get started
+      link: /getting-started
+    - theme: alt
+      text: View on GitHub
+      link: https://github.com/kaptain-sh/kaptain
+  image:
+    src: /home-placeholder.svg
+    alt: A sailboat navigating a network of nodes
+features:
+  - title: Overview
+    details: Learn how node pools and AWS node templates work together.
+    link: /overview
+  - title: Run locally
+    details: Build the CLI and check its version without a cluster or AWS account.
+    link: /getting-started
+  - title: NodePool status
+    details: Check whether a template reference resolves and whether the template is ready.
+    link: /nodepool-status
 ---
-
-# What is Kaptain?
-
-[Kaptain](https://github.com/kaptain-sh/kaptain) is an open source Kubernetes
-node autoscaler written in Rust. It is in early development. The guides here
-describe the controllers on the development branch.
-
-## How the resources fit together
-
-A **NodePool** describes node requirements and names a template in
-`spec.templateRef`. An **AWSNodeTemplate** describes the AWS settings for
-those nodes. Its controller resolves subnet and security group selectors.
-
-The NodePool controller tracks whether the referenced template exists.
-The template reports its own readiness separately.
-
-## Start here
-
-- [Getting started](./getting-started.md) walks through running the CLI locally without an AWS account or Kubernetes cluster.
-- [NodePool status](./nodepool-status.md) explains how to check a template reference in a cluster where Kaptain is already running.

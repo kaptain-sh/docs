@@ -3,7 +3,7 @@
 The English documentation site for [Kaptain](https://github.com/kaptain-sh/kaptain),
 an open source Kubernetes node autoscaler. Built with [Rspress](https://rspress.rs/).
 
-[Overview](docs/index.md) · [Getting started](docs/getting-started.md) · [NodePool status](docs/nodepool-status.md)
+[Overview](docs/overview.md) · [Getting started](docs/getting-started.md) · [NodePool status](docs/nodepool-status.md)
 
 ## Local development
 

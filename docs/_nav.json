@@ -1,4 +1,5 @@
 [
-  { "text": "Documentation", "link": "/", "activeMatch": "^/" },
+  { "text": "Home", "link": "/", "activeMatch": "^/$" },
+  { "text": "Documentation", "link": "/overview", "activeMatch": "^/(overview|getting-started|nodepool-status)" },
   { "text": "Edit the docs", "link": "https://github.com/kaptain-sh/docs" }
 ]
