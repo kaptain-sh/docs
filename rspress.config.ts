@@ -11,6 +11,7 @@ export default defineConfig({
   sitemap: true,
   llms: true,
   themeConfig: {
+    darkMode: 'light',
     socialLinks: [
       {
         icon: 'github',
